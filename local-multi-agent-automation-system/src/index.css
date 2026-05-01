@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* ─── Base Styles ─── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #374151 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* ─── Syntax Highlighting Tokens ─── */
+.tok-keyword {
+  color: #c678dd;
+  font-weight: 500;
+}
+
+.tok-string {
+  color: #98c379;
+}
+
+.tok-comment {
+  color: #5c6370;
+  font-style: italic;
+}
+
+.tok-number {
+  color: #d19a66;
+}
+
+.tok-decorator {
+  color: #e5c07b;
+}
+
+.tok-function {
+  color: #61afef;
+}
+
+/* ─── Selection ─── */
+::selection {
+  background: rgba(59, 130, 246, 0.3);
+}
+
+/* ─── Smooth animations ─── */
+pre code div {
+  transition: background-color 0.15s ease;
+}
+
+/* ─── Prevent layout shift ─── */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
